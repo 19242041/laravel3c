@@ -14,7 +14,7 @@
             <label>Harga</label>    : <input type="text" name="txtharga">
             <label>Stok</label>     : <input type="text" name="txtstok">
             <button type="submit">Simpan</button>
-            <button type="reset">Batal</button>
+            <button type="reset">cancel</button>
         </pre>
     </form>
 </body>
